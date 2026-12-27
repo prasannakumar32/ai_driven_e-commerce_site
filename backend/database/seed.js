@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const Product = require('../models/Product');
 const User = require('../models/User');
 const bcrypt = require('bcryptjs');
-const { getImageArray, productImageMap } = require('../utils/productImages');
+const { getImageArray, getMappedProductImages } = require('../utils/productImages');
 const path = require('path');
 require('dotenv').config({ path: path.join(__dirname, '../../.env') });
 
@@ -3409,13 +3409,6 @@ const sampleUsers = [
   }
 ];
 
-const productionImageAliases = {
-  'Dell XPS 15 Laptop': 'Dell XPS 15',
-  'Sony WH-1000XM5 Headphones': 'Sony WH-1000XM5',
-  'Nike Air Jordan 1': 'Nike Jordan 1 Low',
-  'Speedo Swim Goggles': 'Speedo Swimming Goggles'
-};
-
 const productionImageFallbacks = {
   electronics: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&h=500&fit=crop',
   clothing: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&h=500&fit=crop',
@@ -3427,10 +3420,9 @@ const productionImageFallbacks = {
 };
 
 function getProductionImages(product) {
-  const mappedName = productionImageAliases[product.name] || product.name;
-
-  if (productImageMap[mappedName]) {
-    return getImageArray(mappedName);
+  const mappedImages = getMappedProductImages(product.name);
+  if (mappedImages) {
+    return [mappedImages.main, ...mappedImages.thumbnails];
   }
 
   const fallbackImage = productionImageFallbacks[product.category] || productionImageFallbacks.electronics;
@@ -3522,4 +3514,8 @@ async function seedDatabase() {
   }
 }
 
-seedDatabase();
+if (require.main === module) {
+  seedDatabase();
+}
+
+module.exports = { sampleProducts };

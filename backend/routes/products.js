@@ -5,6 +5,7 @@ const User = require('../models/User');
 const mongoose = require('mongoose');
 const getRecommendations = require('../utils/aiRecommendations').getRecommendations;
 const getRelatedProducts = require('../utils/aiRecommendations').getRelatedProducts;
+const { getMappedProductImages } = require('../utils/productImages');
 
 const withImageFallback = (product) => {
   const plainProduct = typeof product.toObject === 'function'
@@ -15,9 +16,12 @@ const withImageFallback = (product) => {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '') || 'product';
   const fallbackImage = `/api/images/product/${encodeURIComponent(slug)}.jpg?category=${encodeURIComponent(plainProduct.category || 'electronics')}`;
-  const images = Array.isArray(plainProduct.images)
-    ? plainProduct.images.filter(Boolean)
-    : [];
+  const mappedImages = getMappedProductImages(plainProduct.name);
+  const images = mappedImages
+    ? [mappedImages.main, ...mappedImages.thumbnails].filter(Boolean)
+    : Array.isArray(plainProduct.images)
+      ? plainProduct.images.filter(Boolean)
+      : [];
 
   if (!images.includes(fallbackImage)) {
     images.push(fallbackImage);
@@ -205,7 +209,7 @@ router.get('/:id', async (req, res) => {
       return res.status(404).json({ message: 'Product not found' });
     }
 
-    res.json(product);
+    res.json(withImageFallback(product));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -221,7 +225,7 @@ router.get('/:id/recommendations', async (req, res) => {
     }
 
     const recommendations = await getRecommendations(product, req.user?.id);
-    res.json(recommendations);
+    res.json(recommendations.map(withImageFallback));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -236,7 +240,7 @@ router.post('/related', async (req, res) => {
     const relatedProducts = await getRelatedProducts(searchQuery, category, brand, limit);
 
     res.json({
-      products: relatedProducts,
+      products: relatedProducts.map(withImageFallback),
       searchQuery,
       total: relatedProducts.length
     });

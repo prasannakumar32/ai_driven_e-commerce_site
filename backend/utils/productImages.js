@@ -588,11 +588,8 @@ const productImageMap = {
     ]
   },
   'Fishing Rod Combo': {
-    main: 'https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500&h=500&fit=crop',
-    thumbnails: [
-      'https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=300&h=300&fit=crop',
-      'https://images.unsplash.com/photo-1595435934249-5de7a052b41a?w=300&h=300&fit=crop'
-    ]
+    main: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/A_spinning_reel_on_a_rod.jpg/500px-A_spinning_reel_on_a_rod.jpg',
+    thumbnails: []
   },
   'Camping Tent 4-Person': {
     main: 'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop',
@@ -1552,20 +1549,50 @@ const productImageMap = {
   }
 };
 
-// Default case-insensitive image selector
+const downloadedImageManifest = require('../public/images/products/image-manifest.json');
+
+const productImageAliases = {
+  'Dell XPS 15 Laptop': 'Dell XPS 15',
+  'Sony WH-1000XM5 Headphones': 'Sony WH-1000XM5',
+  'Nike Air Jordan 1': 'Nike Jordan 1 Low',
+  'Speedo Swim Goggles': 'Speedo Swimming Goggles',
+  'Spalding NBA Basketball': 'Spalding Basketball'
+};
+
+const getMappedProductImages = (productName) => {
+  const productDownload = downloadedImageManifest[productName];
+  if (productDownload?.path) {
+    return { main: productDownload.path, thumbnails: [] };
+  }
+
+  const mappedName = productImageAliases[productName] || productName;
+  const downloadedImage = downloadedImageManifest[mappedName];
+  if (downloadedImage?.path) {
+    return { main: downloadedImage.path, thumbnails: [] };
+  }
+
+  if (productImageMap[mappedName]) {
+    return productImageMap[mappedName];
+  }
+
+  const matchingKey = Object.keys(productImageMap).find(
+    (key) => key.toLowerCase() === mappedName.toLowerCase()
+  );
+  const matchingImage = matchingKey && downloadedImageManifest[matchingKey];
+  if (matchingImage?.path) {
+    return { main: matchingImage.path, thumbnails: [] };
+  }
+
+  return matchingKey ? productImageMap[matchingKey] : null;
+};
+
+// Default image selector for product names without a curated mapping.
 const getProductImages = (productName) => {
-  // Try exact match first
-  if (productImageMap[productName]) {
-    return productImageMap[productName];
+  const mappedImages = getMappedProductImages(productName);
+  if (mappedImages) {
+    return mappedImages;
   }
-  
-  // Try case-insensitive match
-  for (const [key, value] of Object.entries(productImageMap)) {
-    if (key.toLowerCase() === productName.toLowerCase()) {
-      return value;
-    }
-  }
-  
+
   // Fallback image
   return {
     main: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop',
@@ -1583,6 +1610,7 @@ const getImageArray = (productName) => {
 
 module.exports = {
   productImageMap,
+  getMappedProductImages,
   getProductImages,
   getImageArray
 };
