@@ -71,7 +71,7 @@ router.get('/google/:fileId', async (req, res) => {
       '3D9O0P1Q2R3S4T5U6V7W8X9Y0Z1A2B3C4D': 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop&crop=center'
     };
     
-    const imageUrl = realGoogleImages[fileId] || `https://picsum.photos/seed/${fileId}/300/300.jpg`;
+    const imageUrl = realGoogleImages[fileId] || 'https://images.unsplash.com/photo-1507842217343-583f20270319?w=500&h=500&fit=crop';
     
     // For now, redirect to the Unsplash image
     res.redirect(302, imageUrl);
