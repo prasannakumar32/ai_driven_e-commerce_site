@@ -5,22 +5,22 @@ const User = require('../models/User');
 const mongoose = require('mongoose');
 const getRecommendations = require('../utils/aiRecommendations').getRecommendations;
 const getRelatedProducts = require('../utils/aiRecommendations').getRelatedProducts;
-const { getMappedProductImages } = require('../utils/productImages');
+const {
+  getMappedProductImages,
+  getProductImages,
+  isRemoteImageUrl
+} = require('../utils/productImages');
 
 const withImageFallback = (product) => {
   const plainProduct = typeof product.toObject === 'function'
     ? product.toObject()
     : { ...product };
-  const slug = (plainProduct.name || 'product')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '') || 'product';
-  const fallbackImage = `/api/images/product/${encodeURIComponent(slug)}.jpg?category=${encodeURIComponent(plainProduct.category || 'electronics')}`;
+  const fallbackImage = getProductImages(plainProduct.name).main;
   const mappedImages = getMappedProductImages(plainProduct.name);
   const images = mappedImages
     ? [mappedImages.main, ...mappedImages.thumbnails].filter(Boolean)
     : Array.isArray(plainProduct.images)
-      ? plainProduct.images.filter(Boolean)
+      ? plainProduct.images.filter(isRemoteImageUrl)
       : [];
 
   if (!images.includes(fallbackImage)) {
@@ -193,7 +193,7 @@ router.get('/seller', auth, async (req, res) => {
       .sort({ createdAt: -1 });
     
     console.log('Seller products route - found products:', products.length);
-    res.json(products);
+    res.json(products.map(withImageFallback));
   } catch (error) {
     console.error('Error fetching seller products:', error);
     res.status(500).json({ message: 'Failed to fetch products' });
@@ -273,8 +273,8 @@ router.post('/search', async (req, res) => {
       }
 
       res.json({
-        products,
-        recommendations,
+        products: products.map(withImageFallback),
+        recommendations: recommendations.map(withImageFallback),
         searchQuery: query,
         searchType: 'simple-aggressive'
       });
@@ -346,8 +346,8 @@ router.post('/search', async (req, res) => {
       }
 
       res.json({
-        products,
-        recommendations,
+        products: products.map(withImageFallback),
+        recommendations: recommendations.map(withImageFallback),
         searchQuery: query,
         searchType: 'fallback-enhanced'
       });
@@ -442,6 +442,10 @@ router.post('/', auth, async (req, res) => {
       features = []
     } = req.body;
 
+    if (!Array.isArray(images) || !images.every(isRemoteImageUrl)) {
+      return res.status(400).json({ message: 'Product images must be HTTP or HTTPS URLs.' });
+    }
+
     // Validate required fields
     if (!name || !description || !price || !category || !brand || !stock) {
       return res.status(400).json({ message: 'Please provide all required fields' });
@@ -518,6 +522,10 @@ router.put('/:id', auth, async (req, res) => {
       features
     } = req.body;
 
+    if (images !== undefined && (!Array.isArray(images) || !images.every(isRemoteImageUrl))) {
+      return res.status(400).json({ message: 'Product images must be HTTP or HTTPS URLs.' });
+    }
+
     // Update fields
     if (name) product.name = name;
     if (description) product.description = description;
@@ -529,7 +537,7 @@ router.put('/:id', auth, async (req, res) => {
     if (category) product.category = category;
     if (brand) product.brand = brand;
     if (stock !== undefined) product.stock = parseInt(stock);
-    if (images) product.images = images;
+    if (images !== undefined) product.images = images;
     if (tags) product.tags = Array.isArray(tags) ? tags : tags.split(',').map(t => t.trim()).filter(t => t);
     if (features) product.features = Array.isArray(features) ? features : features.split(',').map(f => f.trim()).filter(f => f);
 

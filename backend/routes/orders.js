@@ -3,10 +3,29 @@ const mongoose = require('mongoose');
 const router = express.Router();
 const Order = require('../models/Order');
 const Product = require('../models/Product');
+const { getProductImageUrl } = require('../utils/productImages');
 const User = require('../models/User');
 const { getRecommendations } = require('../utils/aiRecommendations');
 const { assignDeliveryPartner } = require('../utils/deliveryPartnerAssignment');
 const auth = require('../middleware/auth');
+
+const withImageUrls = (order) => {
+  const orderData = typeof order.toObject === 'function'
+    ? order.toObject()
+    : { ...order };
+
+  orderData.orderItems = (orderData.orderItems || []).map((item) => {
+    const productImages = item.product?.images || [];
+    const image = getProductImageUrl(item.name, [item.image, ...productImages]);
+    const product = item.product?.name
+      ? { ...item.product, images: [image] }
+      : item.product;
+
+    return { ...item, image, product };
+  });
+
+  return orderData;
+};
 
 // Create new order (authenticated users only)
 router.post('/', auth, async (req, res) => {
@@ -162,7 +181,7 @@ router.post('/', auth, async (req, res) => {
         verifiedOrderItems.push({
           name: product.name,
           quantity: item.quantity,
-          image: item.image || product.images?.[0] || '',
+          image: getProductImageUrl(product.name, [item.image, ...(product.images || [])]),
           price: product.price,
           product: product._id,
           seller: sellerData.seller,
@@ -261,7 +280,7 @@ router.post('/', auth, async (req, res) => {
     }
 
     console.log('✅ Order created successfully:', createdOrder._id);
-    res.status(201).json(createdOrder);
+    res.status(201).json(withImageUrls(createdOrder));
   } catch (error) {
     console.error('❌ Order creation error:', error);
     res.status(500).json({ message: error.message || 'Error creating order' });
@@ -277,7 +296,7 @@ router.get('/myorders', auth, async (req, res) => {
       .sort({ createdAt: -1 })
       .populate('orderItems.product', 'name images');
 
-    res.json(orders);
+    res.json(orders.map(withImageUrls));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -307,7 +326,7 @@ router.get('/seller', auth, async (req, res) => {
     const sellerOrders = orders.filter(order =>
       order.orderItems.some(item => item.product.seller && item.product.seller.toString() === userId)
     ).map(order => ({
-      ...order.toObject(),
+      ...withImageUrls(order),
       items: order.orderItems.filter(item =>
         item.product.seller && item.product.seller.toString() === userId
       ).map(item => ({
@@ -358,7 +377,7 @@ router.get('/:id', auth, async (req, res) => {
       return res.status(401).json({ message: 'Not authorized' });
     }
 
-    res.json(order);
+    res.json(withImageUrls(order));
   } catch (error) {
     console.error('Error fetching order:', error);
     res.status(500).json({ message: error.message });
@@ -465,7 +484,7 @@ router.put('/:id/status', auth, async (req, res) => {
     const updatedOrder = await order.save();
 
     console.log(`✅ Order status updated: ${previousStatus} → ${status}`);
-    res.json(updatedOrder);
+    res.json(withImageUrls(updatedOrder));
   } catch (error) {
     console.error('Error updating order status:', error);
     res.status(500).json({ message: error.message || 'Failed to update order status' });
@@ -489,7 +508,7 @@ router.put('/:id/pay', auth, async (req, res) => {
     order.status = 'processing';
 
     const updatedOrder = await order.save();
-    res.json(updatedOrder);
+    res.json(withImageUrls(updatedOrder));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -601,7 +620,7 @@ router.put('/:id/cancel', auth, async (req, res) => {
     const updatedOrder = await order.save({ validateBeforeSave: false });
 
     console.log(`✅ Order ${order._id} successfully cancelled by user ${requestUserId}`);
-    res.json(updatedOrder);
+    res.json(withImageUrls(updatedOrder));
   } catch (error) {
     console.error('❌ Cancel order error:', error);
     res.status(500).json({ 

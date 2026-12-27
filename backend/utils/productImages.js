@@ -1549,7 +1549,33 @@ const productImageMap = {
   }
 };
 
-const downloadedImageManifest = require('../public/images/products/image-manifest.json');
+const productImageManifest = require('../public/images/products/image-manifest.json');
+
+const isRemoteImageUrl = (value) => {
+  if (typeof value !== 'string') {
+    return false;
+  }
+
+  try {
+    const url = new URL(value);
+    return ['http:', 'https:'].includes(url.protocol) && Boolean(url.hostname);
+  } catch {
+    return false;
+  }
+};
+
+const getManifestProductImages = (product) => {
+  const main = product?.sourceUrl;
+  if (!isRemoteImageUrl(main)) {
+    return null;
+  }
+
+  const thumbnails = (product.additionalImages || [])
+    .map((image) => image.sourceUrl)
+    .filter(isRemoteImageUrl);
+
+  return { main, thumbnails };
+};
 
 const productImageAliases = {
   'Dell XPS 15 Laptop': 'Dell XPS 15',
@@ -1560,15 +1586,15 @@ const productImageAliases = {
 };
 
 const getMappedProductImages = (productName) => {
-  const productDownload = downloadedImageManifest[productName];
-  if (productDownload?.path) {
-    return { main: productDownload.path, thumbnails: [] };
+  const productDownload = getManifestProductImages(productImageManifest[productName]);
+  if (productDownload) {
+    return productDownload;
   }
 
   const mappedName = productImageAliases[productName] || productName;
-  const downloadedImage = downloadedImageManifest[mappedName];
-  if (downloadedImage?.path) {
-    return { main: downloadedImage.path, thumbnails: [] };
+  const downloadedImage = getManifestProductImages(productImageManifest[mappedName]);
+  if (downloadedImage) {
+    return downloadedImage;
   }
 
   if (productImageMap[mappedName]) {
@@ -1578,9 +1604,9 @@ const getMappedProductImages = (productName) => {
   const matchingKey = Object.keys(productImageMap).find(
     (key) => key.toLowerCase() === mappedName.toLowerCase()
   );
-  const matchingImage = matchingKey && downloadedImageManifest[matchingKey];
-  if (matchingImage?.path) {
-    return { main: matchingImage.path, thumbnails: [] };
+  const matchingImage = matchingKey && getManifestProductImages(productImageManifest[matchingKey]);
+  if (matchingImage) {
+    return matchingImage;
   }
 
   return matchingKey ? productImageMap[matchingKey] : null;
@@ -1608,9 +1634,21 @@ const getImageArray = (productName) => {
   return [images.main, ...images.thumbnails];
 };
 
+const getProductImageUrl = (productName, imageUrls = []) => {
+  const mappedImages = getMappedProductImages(productName);
+  if (mappedImages) {
+    return mappedImages.main;
+  }
+
+  const existingImage = imageUrls.find(isRemoteImageUrl);
+  return existingImage || getProductImages(productName).main;
+};
+
 module.exports = {
   productImageMap,
+  isRemoteImageUrl,
   getMappedProductImages,
   getProductImages,
-  getImageArray
+  getImageArray,
+  getProductImageUrl
 };

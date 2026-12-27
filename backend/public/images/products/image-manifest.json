@@ -1,1464 +1,3090 @@
 {
   "1984": {
-    "path": "/images/products/product-e188b8fea7bf9ccb.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop",
-    "categoryFallbackFor": "The Great Gatsby"
+    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Pride and Prejudice"
   },
   "iPhone 15 Pro": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Nike Air Max 270": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Adidas Ultraboost 22": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "MacBook Pro 14\"": {
-    "path": "/images/products/product-166fca201b9e361e.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Sony WH-1000XM5 Headphones": {
-    "path": "/images/products/product-58fda96c5fc08256.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "The Great Gatsby": {
-    "path": "/images/products/product-e188b8fea7bf9ccb.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
   "Smart Home Hub": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Yoga Mat Premium": {
-    "path": "/images/products/product-cfa23d7386dc07ce.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Cotton T-Shirt Pack": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "iPad Pro 12.9\"": {
-    "path": "/images/products/product-6465775ee44b5a3a.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Google Pixel 8 Pro": {
-    "path": "/images/products/product-4eb88490a205e60d.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Dell XPS 15 Laptop": {
-    "path": "/images/products/product-a06eb2c3d1570967.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=300&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
   "AirPods Pro 2": {
-    "path": "/images/products/product-a7921edf78fbb5cb.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=300&h=300&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
   "Samsung Galaxy Watch 6": {
-    "path": "/images/products/product-7bab88988b5a6596.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Nike Air Jordan 1": {
-    "path": "/images/products/product-cb54a99ab07b849e.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
   "Adidas Stan Smith": {
-    "path": "/images/products/product-9617d60fa13a0bd7.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Puma RS-X": {
-    "path": "/images/products/product-8c2ff61d57d780ec.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "The Hobbit": {
-    "path": "/images/products/product-a0826d1b7662af27.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+    "source": "Open Library",
+    "sourceUrl": "https://openlibrary.org/works/OL27482W",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Smart LED Bulbs (4-pack)": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Robot Vacuum Cleaner": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Resistance Bands Set": {
-    "path": "/images/products/product-d0456866acb0d66b.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Dumbbells Set (20lbs)": {
-    "path": "/images/products/product-736967774185b664.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "LEGO Architecture Set": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Wireless Charging Pad": {
-    "path": "/images/products/product-7df94e6cdecda701.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
   "Microsoft Surface Pro 9": {
-    "path": "/images/products/product-65fb9346f1bc81a5.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Bose QuietComfort 45": {
-    "path": "/images/products/product-1579fdd170a6e34e.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Fitbit Charge 6": {
-    "path": "/images/products/product-e4725513731ebdf1.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Kindle Paperwhite": {
-    "path": "/images/products/product-1e981c7e80c8506a.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "JBL Flip 6 Speaker": {
-    "path": "/images/products/product-4f11a9f3de1094b4.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Logitech MX Master 3S": {
-    "path": "/images/products/product-626ad85f6718eb67.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Anker PowerCore 10000": {
-    "path": "/images/products/product-da5d1c44be655992.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Garmin Forerunner 245": {
-    "path": "/images/products/product-e4725513731ebdf1.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Nintendo Switch OLED": {
-    "path": "/images/products/product-533befcb5792e874.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Reebok CrossFit Nano 8": {
-    "path": "/images/products/product-cabeefbac0d7465c.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "New Balance 990v5": {
-    "path": "/images/products/product-18faa57b7ee103c2.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "ASICS Gel-Kayano 29": {
-    "path": "/images/products/product-cabeefbac0d7465c.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "The North Face Backpack": {
-    "path": "/images/products/product-12bd1662598465fd.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Columbia Rain Jacket": {
-    "path": "/images/products/product-8daedff30fb2d829.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Patagonia Fleece Jacket": {
-    "path": "/images/products/product-4c6ad0961df48dbd.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=500&fit=crop"
+    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Merino Wool Sweater": {
-    "path": "/images/products/product-e32abeb5205aec1b.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop"
-  },
-  "Polo Shirt": {
-    "path": "/images/products/product-b60d97f20d541984.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
-  },
-  "Wool Coat": {
-    "path": "/images/products/product-10d409d283b52382.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500&h=500&fit=crop"
-  },
-  "To Kill a Mockingbird": {
-    "path": "/images/products/product-c9f88ead2ea3d030.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=300&h=300&fit=crop"
-  },
-  "Pride and Prejudice": {
-    "path": "/images/products/product-e3d68f9693f04ded.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop"
-  },
-  "Harry Potter Series Set": {
-    "path": "/images/products/product-e3d68f9693f04ded.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop"
-  },
-  "Coffee Table Book Collection": {
-    "path": "/images/products/product-a0826d1b7662af27.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
-  },
-  "Smart Thermostat": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Security Camera System": {
-    "path": "/images/products/product-4baf1e4b516a6f57.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
-  },
-  "Air Purifier": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Espresso Machine": {
-    "path": "/images/products/product-4c0a7fee11706148.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&h=500&fit=crop"
-  },
-  "Standing Desk Converter": {
-    "path": "/images/products/product-fbbeac6c12b79a0a.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&h=500&fit=crop"
-  },
-  "Foam Roller": {
-    "path": "/images/products/product-78aa1665bf63e263.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=500&fit=crop"
-  },
-  "Jump Rope": {
-    "path": "/images/products/product-d0456866acb0d66b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500&h=500&fit=crop"
-  },
-  "Exercise Ball": {
-    "path": "/images/products/product-52f31c8cf1806b3b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=500&h=500&fit=crop"
-  },
-  "Kettlebell Set": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Sunscreen SPF 50": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop"
-  },
-  "Lip Balm Set": {
-    "path": "/images/products/product-1bba132941e5bc6e.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&h=500&fit=crop"
-  },
-  "Art Supplies Set": {
-    "path": "/images/products/product-566515d48748a653.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=500&h=500&fit=crop"
-  },
-  "Remote Control Car": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Musical Instrument Set": {
-    "path": "/images/products/product-2f57deafb1e18a25.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=500&h=500&fit=crop"
-  },
-  "Science Kit": {
-    "path": "/images/products/product-bd62165bd18b2c00.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=500&h=500&fit=crop"
-  },
-  "Building Blocks Set": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop"
-  },
-  "Outdoor Playhouse": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Gaming Keyboard RGB": {
-    "path": "/images/products/product-bc75bb60790cb886.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=500&h=500&fit=crop"
-  },
-  "Gaming Mouse Wireless": {
-    "path": "/images/products/product-626ad85f6718eb67.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop"
-  },
-  "Wireless Earbuds": {
-    "path": "/images/products/product-7bf185770863e5e0.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&h=500&fit=crop"
-  },
-  "Smart Watch": {
-    "path": "/images/products/product-e4725513731ebdf1.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop"
-  },
-  "Tablet Stand": {
-    "path": "/images/products/product-f4a74d42ccfbecdb.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop"
-  },
-  "Running Shorts": {
-    "path": "/images/products/product-6ff0e52f8eff41d5.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop"
-  },
-  "Sports Bra": {
-    "path": "/images/products/product-6ff0e52f8eff41d5.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop"
-  },
-  "Winter Gloves": {
-    "path": "/images/products/product-acde115d2aea2cfe.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500&h=500&fit=crop"
-  },
-  "Hiking Boots": {
-    "path": "/images/products/product-5270f4619fc95837.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=500&h=500&fit=crop"
-  },
-  "Cookbook Collection": {
-    "path": "/images/products/product-1e981c7e80c8506a.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&h=500&fit=crop"
-  },
-  "Smart Doorbell": {
-    "path": "/images/products/product-4baf1e4b516a6f57.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
-  },
-  "Smart Lock": {
-    "path": "/images/products/product-4baf1e4b516a6f57.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
-  },
-  "Electric Toothbrush": {
-    "path": "/images/products/product-4baf1e4b516a6f57.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
-  },
-  "Protein Powder": {
-    "path": "/images/products/product-05fcff39865aef0b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500&h=500&fit=crop"
-  },
-  "LG OLED TV 55\"": {
-    "path": "/images/products/product-fd42b5566a19292b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&h=500&fit=crop"
-  },
-  "Canon EOS R6": {
-    "path": "/images/products/product-250a50bbf4d6ea94.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&h=500&fit=crop"
-  },
-  "Dyson V15 Detect": {
-    "path": "/images/products/product-1b25bd26e88258f2.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=500&h=500&fit=crop"
-  },
-  "Samsung QLED TV 65\"": {
-    "path": "/images/products/product-fd42b5566a19292b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&h=500&fit=crop"
-  },
-  "Sony A7 IV": {
-    "path": "/images/products/product-250a50bbf4d6ea94.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&h=500&fit=crop"
-  },
-  "Bose SoundLink Revolve": {
-    "path": "/images/products/product-4f11a9f3de1094b4.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop"
-  },
-  "iPad Air 5": {
-    "path": "/images/products/product-f4a74d42ccfbecdb.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop"
-  },
-  "Samsung Galaxy Tab S8": {
-    "path": "/images/products/product-f4a74d42ccfbecdb.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop"
-  },
-  "Sonos Beam Soundbar": {
-    "path": "/images/products/product-e4341219523fd19f.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=500&h=500&fit=crop"
-  },
-  "GoPro Hero 11": {
-    "path": "/images/products/product-b2e8af4a137a136e.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop"
-  },
-  "Razer Blade 15": {
-    "path": "/images/products/product-426a6414c377349c.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=500&h=500&fit=crop"
-  },
-  "DJI Mini 3 Pro": {
-    "path": "/images/products/product-0219c7ea96d8fb4f.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&h=500&fit=crop"
-  },
-  "Amazon Echo Studio": {
-    "path": "/images/products/product-e4341219523fd19f.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=500&h=500&fit=crop"
-  },
-  "Ring Video Doorbell Pro": {
-    "path": "/images/products/product-4baf1e4b516a6f57.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
-  },
-  "Denim Jacket": {
-    "path": "/images/products/product-6b7728c57e07349f.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&h=500&fit=crop"
-  },
-  "Henley Shirt": {
-    "path": "/images/products/product-61ad1908a60781c2.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=500&fit=crop"
-  },
-  "Chino Pants": {
-    "path": "/images/products/product-c0afc1b3e8158687.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500&h=500&fit=crop"
-  },
-  "Flannel Shirt": {
-    "path": "/images/products/product-1df4eb8092795240.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&h=500&fit=crop"
-  },
-  "V-Neck Sweater": {
-    "path": "/images/products/product-e32abeb5205aec1b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop"
-  },
-  "Dress Shirt": {
-    "path": "/images/products/product-e290b2e56aee3d41.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&h=500&fit=crop"
-  },
-  "Cardigan Sweater": {
-    "path": "/images/products/product-e32abeb5205aec1b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop"
-  },
-  "Track Pants": {
-    "path": "/images/products/product-6ff0e52f8eff41d5.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop"
-  },
-  "Tank Top": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop"
-  },
-  "Blazer Jacket": {
-    "path": "/images/products/product-7a9784f7abb8fbca.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&h=500&fit=crop"
-  },
-  "Polo Dress": {
-    "path": "/images/products/product-b7f672104fe5c76e.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=500&fit=crop"
-  },
-  "Leggings": {
-    "path": "/images/products/product-7b6d44c1f5f25231.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
-  },
-  "Button-Up Shirt": {
-    "path": "/images/products/product-61ad1908a60781c2.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=500&fit=crop"
-  },
-  "Puffer Vest": {
-    "path": "/images/products/product-4c6ad0961df48dbd.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=500&fit=crop"
-  },
-  "Yoga Pants": {
-    "path": "/images/products/product-7b6d44c1f5f25231.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
-  },
-  "Casual Shorts": {
-    "path": "/images/products/product-1598eaea3ed578e3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=500&fit=crop"
-  },
-  "Turtleneck Sweater": {
-    "path": "/images/products/product-e32abeb5205aec1b.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop"
-  },
-  "Windbreaker Jacket": {
-    "path": "/images/products/product-8daedff30fb2d829.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop"
-  },
-  "Dress Pants": {
-    "path": "/images/products/product-c0afc1b3e8158687.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500&h=500&fit=crop"
-  },
-  "Graphic T-Shirt": {
-    "path": "/images/products/product-d36f7f00e44fe12d.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&h=500&fit=crop"
-  },
-  "Knit Hat": {
-    "path": "/images/products/product-0c95ef77d4f31ff8.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
-  },
-  "Leather Belt": {
-    "path": "/images/products/product-12bd1662598465fd.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
-  },
-  "Socks Pack": {
-    "path": "/images/products/product-3c699c8905851b44.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=500&h=500&fit=crop"
-  },
-  "Scarf": {
-    "path": "/images/products/product-0c95ef77d4f31ff8.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
-  },
-  "Baseball Cap": {
-    "path": "/images/products/product-2da0aed662e5e0f7.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&h=500&fit=crop"
-  },
-  "Leather Wallet": {
-    "path": "/images/products/product-6a0c148c5cff1984.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&h=500&fit=crop"
-  },
-  "Nike Football": {
-    "path": "/images/products/product-627fce34b4a60baa.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop"
-  },
-  "Adidas Football": {
-    "path": "/images/products/product-627fce34b4a60baa.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop"
-  },
-  "Carrom Board Set": {
-    "path": "/images/products/product-25da300bd7b05826.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=500&h=500&fit=crop"
-  },
-  "Cycling Helmet": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Golf Club Set": {
-    "path": "/images/products/product-e24f8ddc761a95a3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&h=500&fit=crop"
-  },
-  "Punching Bag": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Fishing Rod Combo": {
-    "path": "/images/products/product-2642a443c01284ff.jpg",
-    "source": "Wikimedia Commons",
-    "creator": "JaredMcKenzie",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_spinning_reel_on_a_rod.jpg"
-  },
-  "Camping Tent 4-Person": {
-    "path": "/images/products/product-3c2b5ea06e208dac.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop"
-  },
-  "Sleeping Bag Premium": {
-    "path": "/images/products/product-3c2b5ea06e208dac.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop"
-  },
-  "Hiking Backpack": {
-    "path": "/images/products/product-12bd1662598465fd.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
-  },
-  "Mountain Bike": {
-    "path": "/images/products/product-c8fbffc6485d2b69.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop"
-  },
-  "Treadmill Electric": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Exercise Bike": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Rowing Machine": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Elliptical Trainer": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Gym Weight Plates Set": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Gym Barbell Set": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Exercise Bench": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Punching Bag Stand": {
-    "path": "/images/products/product-736967774185b664.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop"
-  },
-  "Snorkel Set Premium": {
-    "path": "/images/products/product-8c3c9799e7a34f1c.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop"
-  },
-  "Diving Mask Set": {
-    "path": "/images/products/product-8c3c9799e7a34f1c.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop"
-  },
-  "Wetsuit Full Body": {
-    "path": "/images/products/product-8c3c9799e7a34f1c.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop"
-  },
-  "Samsung Galaxy S24 Ultra": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "iPhone 15 Pro"
-  },
-  "Organic Face Cream": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Sunscreen SPF 50"
-  },
-  "LEGO Creator Expert": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "LEGO Architecture Set"
-  },
-  "Under Armour Hoodie": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Cotton T-Shirt Pack"
-  },
-  "Levi's 501 Jeans": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Cotton T-Shirt Pack"
-  },
-  "Vitamin C Serum": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Sunscreen SPF 50"
-  },
-  "Hydrating Face Mask": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Sunscreen SPF 50"
-  },
-  "Drone with Camera": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "iPhone 15 Pro"
-  },
-  "Wilson Pro Staff Tennis Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
-  },
-  "Spalding NBA Basketball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
-  },
-  "Yonex Astrox 88D Badminton Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
-  },
-  "Speedo Swim Goggles": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Cargo Pants": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Famous_Cargo_Pants.png",
+    "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Youngderek619&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Youngderek619 (page does not exist)\">Youngderek619</a>",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "additionalImages": []
+  },
+  "Polo Shirt": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Cotton T-Shirt Pack"
+    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
-  "The Catcher in the Rye": {
-    "path": "/images/products/product-e188b8fea7bf9ccb.jpg",
+  "Wool Coat": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop",
-    "categoryFallbackFor": "The Great Gatsby"
+    "sourceUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Mystery Novel Set": {
-    "path": "/images/products/product-e188b8fea7bf9ccb.jpg",
+  "To Kill a Mockingbird": {
+    "source": "Open Library",
+    "sourceUrl": "https://openlibrary.org/works/OL221715W",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Pride and Prejudice": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop",
-    "categoryFallbackFor": "The Great Gatsby"
+    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Retinol Cream": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
+  "Harry Potter Series Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Coffee Table Book Collection": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Smart Thermostat": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Security Camera System": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Air Purifier": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Espresso Machine": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Standing Desk Converter": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Foam Roller": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Jump Rope": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Exercise Ball": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Kettlebell Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Sunscreen SPF 50": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
     "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Sunscreen SPF 50"
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Eye Cream": {
-    "path": "/images/products/product-2a032e8c4ee68095.jpg",
+  "Lip Balm Set": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Sunscreen SPF 50"
+    "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Board Game Collection": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
+  "Art Supplies Set": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "LEGO Architecture Set"
+    "sourceUrl": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Puzzle Collection": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cube,_from_Simon_Tatham%27s_Portable_Puzzle_Collection,_small_window.png",
+    "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Theanswertolifetheuniverseandeverything\" title=\"User:Theanswertolifetheuniverseandeverything\">Anselm Schüler</a>",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "additionalImages": []
+  },
+  "Remote Control Car": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Musical Instrument Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Science Kit": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Building Blocks Set": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
     "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "LEGO Architecture Set"
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Action Figure Collection": {
-    "path": "/images/products/product-ae49313ce15bf507.jpg",
+  "Outdoor Playhouse": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "LEGO Architecture Set"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "4K Webcam": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
+  "Gaming Keyboard RGB": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "iPhone 15 Pro"
+    "sourceUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "USB-C Hub": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
+  "Gaming Mouse Wireless": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "iPhone 15 Pro"
+    "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Meta Quest 2": {
-    "path": "/images/products/product-822723d130a6d4f8.jpg",
+  "Wireless Earbuds": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1592286927505-1def25115558?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "iPhone 15 Pro"
+    "sourceUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Crew Neck Sweatshirt": {
-    "path": "/images/products/product-10ac837e251aa4c3.jpg",
+  "Smart Watch": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Tablet Stand": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Running Shorts": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Sports Bra": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Winter Gloves": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Hiking Boots": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Cookbook Collection": {
+    "source": "Open Library",
+    "sourceUrl": "https://openlibrary.org/works/OL17051256W",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&h=500&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Smart Doorbell": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Smart Lock": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Electric Toothbrush": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Protein Powder": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "LG OLED TV 55\"": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461151304267-38535e780c79?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Canon EOS R6": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Dyson V15 Detect": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Samsung QLED TV 65\"": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461151304267-38535e780c79?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Sony A7 IV": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Bose SoundLink Revolve": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "iPad Air 5": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Samsung Galaxy Tab S8": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Sonos Beam Soundbar": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "GoPro Hero 11": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Razer Blade 15": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "DJI Mini 3 Pro": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Amazon Echo Studio": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Ring Video Doorbell Pro": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Denim Jacket": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Henley Shirt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Chino Pants": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Flannel Shirt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "V-Neck Sweater": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Dress Shirt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Cardigan Sweater": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Track Pants": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Tank Top": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
     "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Cotton T-Shirt Pack"
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "SG Cricket Bat": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Blazer Jacket": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Kookaburra Cricket Bat": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Polo Dress": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Gray-Nicolls Cricket Bat": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Leggings": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop",
+    "additionalImages": []
   },
-  "SS Cricket Bat": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Button-Up Shirt": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Duke Cricket Ball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Puffer Vest": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=300&fit=crop"
+      }
+    ]
   },
-  "Wilson Basketball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+  "Yoga Pants": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Casual Shorts": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Turtleneck Sweater": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eugenioseverinconcha.jpg",
+    "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Eseverin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Eseverin (page does not exist)\">Eseverin</a>",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Windbreaker Jacket": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Dress Pants": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Graphic T-Shirt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Knit Hat": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Leather Belt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Socks Pack": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Scarf": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&h=300&fit=crop",
+    "additionalImages": []
+  },
+  "Baseball Cap": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kit_baseball_cap_doosanbears10.png",
+    "creator": "<a href=\"https://ko.wikipedia.org/wiki/User:kjg200044\" class=\"extiw\" title=\"ko:User:kjg200044\">ko:User:kjg200044</a>",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "additionalImages": [
+      {
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baseball-Cap-c.jpg",
+        "creator": "Me",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&h=500&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Leather Wallet": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=300&h=300&fit=crop"
+      }
+    ]
   },
   "Spalding Basketball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": []
+  },
+  "Nike Football": {
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Adidas Football": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Carrom Board Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Cycling Helmet": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Golf Club Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Punching Bag": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Fishing Rod Combo": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/A_spinning_reel_on_a_rod.jpg/500px-A_spinning_reel_on_a_rod.jpg",
+    "additionalImages": []
+  },
+  "Camping Tent 4-Person": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Sleeping Bag Premium": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Hiking Backpack": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Mountain Bike": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Treadmill Electric": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Exercise Bike": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Rowing Machine": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Elliptical Trainer": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Gym Weight Plates Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Gym Barbell Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Exercise Bench": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Punching Bag Stand": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Snorkel Set Premium": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Diving Mask Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Wetsuit Full Body": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ]
+  },
+  "Samsung Galaxy S24 Ultra": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Samsung Galaxy Tab S8"
+  },
+  "Organic Face Cream": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Lip Balm Set"
+  },
+  "LEGO Creator Expert": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "LEGO Architecture Set"
+  },
+  "Under Armour Hoodie": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Running Shorts"
+  },
+  "Levi's 501 Jeans": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Denim Jacket"
+  },
+  "Vitamin C Serum": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Sunscreen SPF 50"
+  },
+  "Hydrating Face Mask": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Lip Balm Set"
+  },
+  "Drone with Camera": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "DJI Mini 3 Pro"
+  },
+  "Wilson Pro Staff Tennis Racket": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Stan Smith"
+  },
+  "Spalding NBA Basketball": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": [],
+    "relatedFallbackFor": "Spalding Basketball"
+  },
+  "Yonex Astrox 88D Badminton Racket": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "ASICS Gel-Kayano 29"
+  },
+  "Speedo Swim Goggles": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Wetsuit Full Body"
+  },
+  "The Catcher in the Rye": {
+    "source": "Open Library",
+    "sourceUrl": "https://openlibrary.org/works/OL221715W",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "To Kill a Mockingbird"
+  },
+  "Mystery Novel Set": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Pride and Prejudice"
+  },
+  "Retinol Cream": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Sunscreen SPF 50"
+  },
+  "Eye Cream": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Sunscreen SPF 50"
+  },
+  "Board Game Collection": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cube,_from_Simon_Tatham%27s_Portable_Puzzle_Collection,_small_window.png",
+    "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Theanswertolifetheuniverseandeverything\" title=\"User:Theanswertolifetheuniverseandeverything\">Anselm Schüler</a>",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "additionalImages": [],
+    "relatedFallbackFor": "Puzzle Collection"
+  },
+  "Action Figure Collection": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "LEGO Architecture Set"
+  },
+  "4K Webcam": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=300&fit=crop",
+    "additionalImages": [],
+    "relatedFallbackFor": "GoPro Hero 11"
+  },
+  "USB-C Hub": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "JBL Flip 6 Speaker"
+  },
+  "Meta Quest 2": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Nintendo Switch OLED"
+  },
+  "Crew Neck Sweatshirt": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop",
+    "additionalImages": [],
+    "relatedFallbackFor": "Polo Shirt"
+  },
+  "SG Cricket Bat": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Nike Football"
+  },
+  "Kookaburra Cricket Bat": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": [],
+    "relatedFallbackFor": "Spalding Basketball"
+  },
+  "Gray-Nicolls Cricket Bat": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop",
+    "additionalImages": [],
+    "relatedFallbackFor": "Nike Air Jordan 1"
+  },
+  "SS Cricket Bat": {
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
+  },
+  "Duke Cricket Ball": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": [],
+    "relatedFallbackFor": "Spalding Basketball"
+  },
+  "Wilson Basketball": {
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": [],
+    "relatedFallbackFor": "Spalding Basketball"
   },
   "Kookaburra Cricket Ball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
   },
   "SG Cricket Ball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Punching Bag"
   },
   "SF Cricket Helmet": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Cycling Helmet"
   },
   "Masuri Cricket Helmet": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Cycling Helmet"
   },
   "Gray-Nicolls Pads": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Sleeping Bag Premium"
   },
   "SG Batting Gloves": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
   },
   "Kookaburra Wicket Keeping Gloves": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
   },
   "Wilson Tennis Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Mountain Bike"
   },
   "Babolat Tennis Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Stan Smith"
   },
   "Head Tennis Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
   },
   "Wilson Badminton Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Cycling Helmet"
   },
   "Yonex Badminton Racket": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop",
+    "additionalImages": [],
+    "relatedFallbackFor": "Yoga Pants"
   },
   "Mikasa Volleyball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Football"
   },
   "Wilson Volleyball": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
-    "source": "Unsplash",
-    "license": "Unsplash License",
-    "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1922_Spalding_basketball.jpg",
+    "creator": "Spalding",
+    "license": "Public domain",
+    "additionalImages": [],
+    "relatedFallbackFor": "Spalding Basketball"
   },
   "Speedo Swimming Goggles": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Diving Mask Set"
   },
   "Arena Swimming Cap": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Hiking Backpack"
   },
   "Table Tennis Paddle Set": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300&h=300&fit=crop"
+      },
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Adidas Stan Smith"
   },
   "Chess Board Premium": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Carrom Board Set"
   },
   "Skateboard Pro": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/A_spinning_reel_on_a_rod.jpg/500px-A_spinning_reel_on_a_rod.jpg",
+    "additionalImages": [],
+    "relatedFallbackFor": "Fishing Rod Combo"
   },
   "Roller Skates Set": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Foam Roller"
   },
   "Boxing Gloves": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Punching Bag"
   },
   "Boxing Speed Bag": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Punching Bag"
   },
   "Karate Gi Uniform": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Hiking Backpack"
   },
   "Judo Gi Uniform": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Punching Bag"
   },
   "Taekwondo Dobok": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Diving Mask Set"
   },
   "Climbing Rope": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Cycling Helmet"
   },
   "Climbing Harness": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Cycling Helmet"
   },
   "Climbing Carabiner Set": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Dumbbells Set (20lbs)"
   },
   "Surfboard Beginner": {
-    "path": "/images/products/product-0a67cbddf5363db3.jpg",
     "source": "Unsplash",
     "license": "Unsplash License",
     "licenseUrl": "https://unsplash.com/license",
-    "sourceUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
-    "categoryFallbackFor": "Nike Air Max 270"
+    "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+    "additionalImages": [
+      {
+        "source": "Unsplash",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "sourceUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop"
+      }
+    ],
+    "relatedFallbackFor": "Hiking Backpack"
   }
 }

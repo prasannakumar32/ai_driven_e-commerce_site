@@ -46,6 +46,7 @@ import { useTheme } from '@mui/material/styles';
 import { productAPI, aiAPI } from '../utils/api';
 import { useCart } from '../contexts/CartContext';
 import { useAuth } from '../contexts/AuthContext';
+import { isValidImageUrl, parseImageUrls } from '../utils/imageUrls';
 
 const Products = () => {
   const navigate = useNavigate();
@@ -67,11 +68,13 @@ const Products = () => {
   const [totalProducts, setTotalProducts] = useState(0);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [addProductOpen, setAddProductOpen] = useState(false);
+  const [productFormError, setProductFormError] = useState('');
   
   // Dynamic filter options based on current products
   const [availableCategories, setAvailableCategories] = useState([]);
   const [availableBrands, setAvailableBrands] = useState([]);
   const [availablePriceRange, setAvailablePriceRange] = useState([0, 100000]);
+  const [imageUrlsInput, setImageUrlsInput] = useState('');
   const [formData, setFormData] = useState({
     name: '',
     description: '',
@@ -425,24 +428,23 @@ const Products = () => {
 
   // Seller functions
   const handleInputChange = (field) => (event) => {
+    setProductFormError('');
     setFormData({
       ...formData,
       [field]: event.target.value
     });
   };
 
-  const handleImageUpload = (event) => {
-    const files = Array.from(event.target.files);
-    setFormData({
-      ...formData,
-      images: files.map(file => URL.createObjectURL(file))
-    });
-  };
-
   const handleAddProduct = async (e) => {
     e.preventDefault();
     
+    if (formData.images.some((image) => !isValidImageUrl(image))) {
+      setProductFormError('Enter each product image as an HTTP or HTTPS URL.');
+      return;
+    }
+
     try {
+      setProductFormError('');
       const productData = {
         ...formData,
         price: parseFloat(formData.price),
@@ -458,14 +460,18 @@ const Products = () => {
         body: JSON.stringify(productData)
       });
 
-      if (response.ok) {
-        const newProduct = await response.json();
-        setProducts([newProduct, ...products]);
-        setAddProductOpen(false);
-        resetForm();
+      const responseData = await response.json();
+      if (!response.ok) {
+        setProductFormError(responseData.message || 'Failed to add product.');
+        return;
       }
+
+      setProducts([responseData, ...products]);
+      setAddProductOpen(false);
+      resetForm();
     } catch (error) {
       console.error('Error adding product:', error);
+      setProductFormError('Failed to add product. Please try again.');
     }
   };
 
@@ -481,6 +487,8 @@ const Products = () => {
       tags: '',
       features: ''
     });
+    setImageUrlsInput('');
+    setProductFormError('');
   };
 
   const renderAddProductForm = () => {
@@ -489,6 +497,11 @@ const Products = () => {
     return (
       <Box component="form" onSubmit={handleAddProduct}>
         <Grid container spacing={2}>
+          {productFormError && (
+            <Grid size={{ xs: 12 }}>
+              <Typography color="error" role="alert">{productFormError}</Typography>
+            </Grid>
+          )}
           <Grid size={{ xs: 12 }}>
             <TextField
               fullWidth
@@ -569,11 +582,21 @@ const Products = () => {
           <Grid size={{ xs: 12 }}>
             <TextField
               fullWidth
-              label="Product Images *"
-              type="file"
-              inputProps={{ multiple: true, accept: 'image/*' }}
-              onChange={handleImageUpload}
-              helperText="Upload product images"
+              label="Product Image URLs"
+              multiline
+              minRows={2}
+              value={imageUrlsInput}
+              onChange={(event) => {
+                const value = event.target.value;
+                setImageUrlsInput(value);
+                setProductFormError('');
+                setFormData({
+                  ...formData,
+                  images: parseImageUrls(value)
+                });
+              }}
+              error={formData.images.some((image) => !isValidImageUrl(image))}
+              helperText="Enter HTTP or HTTPS image URLs, one per line or comma-separated."
               size="small"
             />
           </Grid>
@@ -582,34 +605,36 @@ const Products = () => {
             <Grid size={{ xs: 12 }}>
               <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1 }}>
                 {formData.images.map((image, index) => (
-                  <Box key={index} sx={{ position: 'relative' }}>
-                    <img
-                      src={image}
-                      alt={`Product ${index + 1}`}
-                      style={{
-                        width: 60,
-                        height: 60,
-                        objectFit: 'cover',
-                        borderRadius: 4
-                      }}
-                    />
-                    <IconButton
-                      size="small"
-                      sx={{
-                        position: 'absolute',
-                        top: -5,
-                        right: -5,
-                        bgcolor: 'white',
-                        '&:hover': { bgcolor: 'grey.100' }
-                      }}
-                      onClick={() => {
-                        const newImages = formData.images.filter((_, i) => i !== index);
-                        setFormData({ ...formData, images: newImages });
-                      }}
-                    >
-                      <Close fontSize="small" />
-                    </IconButton>
-                  </Box>
+                  isValidImageUrl(image) && (
+                    <Box key={`${image}-${index}`} sx={{ position: 'relative' }}>
+                      <img
+                        src={image}
+                        alt={`Product ${index + 1}`}
+                        style={{
+                          width: 60,
+                          height: 60,
+                          objectFit: 'cover',
+                          borderRadius: 4
+                        }}
+                      />
+                      <IconButton
+                        size="small"
+                        sx={{
+                          position: 'absolute',
+                          top: -5,
+                          right: -5,
+                          bgcolor: 'white',
+                          '&:hover': { bgcolor: 'grey.100' }
+                        }}
+                        onClick={() => {
+                          const newImages = formData.images.filter((_, i) => i !== index);
+                          setFormData({ ...formData, images: newImages });
+                        }}
+                      >
+                        <Close fontSize="small" />
+                      </IconButton>
+                    </Box>
+                  )
                 ))}
               </Box>
             </Grid>

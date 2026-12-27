@@ -52,12 +52,11 @@ import {
   Cancel,
   Refresh,
   Category,
-  LocalOffer,
-  CloudUpload
+  LocalOffer
 } from '@mui/icons-material';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
 import api from '../utils/api';
+import { isValidImageUrl, parseImageUrls } from '../utils/imageUrls';
 
 const SellerDashboard = () => {
   const navigate = useNavigate();
@@ -79,6 +78,7 @@ const SellerDashboard = () => {
     trackingNumber: '',
     notes: ''
   });
+  const [imageUrlsInput, setImageUrlsInput] = useState('');
   const [formData, setFormData] = useState({
     name: '',
     description: '',
@@ -148,14 +148,6 @@ const SellerDashboard = () => {
     });
   };
 
-  const handleImageUpload = (event) => {
-    const files = Array.from(event.target.files);
-    setFormData({
-      ...formData,
-      images: files.map(file => URL.createObjectURL(file))
-    });
-  };
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     
@@ -177,6 +169,11 @@ const SellerDashboard = () => {
       
       if (isNaN(stock) || stock < 0) {
         setError('Please enter a valid stock quantity (0 or greater)');
+        return;
+      }
+
+      if (formData.images.some((image) => !isValidImageUrl(image))) {
+        setError('Enter each product image as an HTTP or HTTPS URL.');
         return;
       }
 
@@ -234,6 +231,7 @@ const SellerDashboard = () => {
       tags: product.tags?.join(', ') || '',
       features: product.features?.join(', ') || ''
     });
+    setImageUrlsInput((product.images || []).join('\n'));
     setOpenDialog(true);
   };
 
@@ -298,6 +296,7 @@ const SellerDashboard = () => {
       tags: '',
       features: ''
     });
+    setImageUrlsInput('');
   };
 
   const renderProductForm = () => (
@@ -474,77 +473,65 @@ const SellerDashboard = () => {
           📸 Product Images
         </Typography>
         
-        <Button
-          variant="outlined"
-          component="label"
-          sx={{ 
-            border: '2px dashed #2874F0', 
-            p: 3, 
-            width: '100%', 
-            color: '#2874F0',
-            '&:hover': { 
-              border: '2px solid #1976D2', 
-              color: '#1976D2',
-              bgcolor: 'rgba(25, 118, 210, 0.04)'
-            }
+        <TextField
+          fullWidth
+          multiline
+          minRows={2}
+          label="Product Image URLs"
+          value={imageUrlsInput}
+          onChange={(event) => {
+            const value = event.target.value;
+            if (error) setError(null);
+            setImageUrlsInput(value);
+            setFormData({
+              ...formData,
+              images: parseImageUrls(value)
+            });
           }}
-        >
-          <Box sx={{ textAlign: 'center' }}>
-            <CloudUpload sx={{ fontSize: 40, color: '#2874F0', mb: 1 }} />
-            <Typography variant="body2" sx={{ color: '#2874F0', fontWeight: 500 }}>
-              Click to upload product images
-            </Typography>
-            <Typography variant="caption" color="text.secondary">
-              Supported formats: JPG, PNG, GIF (Max 5MB)
-            </Typography>
-            <input
-              type="file"
-              multiple
-              accept="image/*"
-              onChange={handleImageUpload}
-              style={{ display: 'none' }}
-            />
-          </Box>
-        </Button>
+          error={formData.images.some((image) => !isValidImageUrl(image))}
+          helperText="Enter HTTP or HTTPS image URLs, one per line or comma-separated."
+        />
         
         {formData.images.length > 0 && (
           <Box sx={{ mt: 3 }}>
             <Typography variant="subtitle2" sx={{ mb: 2, color: '#666' }}>
-              Uploaded Images ({formData.images.length}/5)
+              Image previews ({formData.images.filter(isValidImageUrl).length})
             </Typography>
             <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2 }}>
               {formData.images.map((image, index) => (
-                <Box key={index} sx={{ position: 'relative' }}>
-                  <img
-                    src={image}
-                    alt={`Product ${index + 1}`}
-                    style={{
-                      width: 120,
-                      height: 120,
-                      objectFit: 'cover',
-                      borderRadius: 8,
-                      border: '2px solid #e0e0e0'
-                    }}
-                  />
-                  <IconButton
-                    size="small"
-                    sx={{
-                      position: 'absolute',
-                      top: -8,
-                      right: -8,
-                      bgcolor: '#ff4757',
-                      color: 'white',
-                      '&:hover': { bgcolor: '#ff3838' },
-                      boxShadow: 2
-                    }}
-                    onClick={() => {
-                      const newImages = formData.images.filter((_, i) => i !== index);
-                      setFormData({ ...formData, images: newImages });
-                    }}
-                  >
-                    <Close fontSize="small" />
-                  </IconButton>
-                </Box>
+                isValidImageUrl(image) && (
+                  <Box key={`${image}-${index}`} sx={{ position: 'relative' }}>
+                    <img
+                      src={image}
+                      alt={`Product ${index + 1}`}
+                      style={{
+                        width: 120,
+                        height: 120,
+                        objectFit: 'cover',
+                        borderRadius: 8,
+                        border: '2px solid #e0e0e0'
+                      }}
+                    />
+                    <IconButton
+                      size="small"
+                      sx={{
+                        position: 'absolute',
+                        top: -8,
+                        right: -8,
+                        bgcolor: '#ff4757',
+                        color: 'white',
+                        '&:hover': { bgcolor: '#ff3838' },
+                        boxShadow: 2
+                      }}
+                      onClick={() => {
+                        const newImages = formData.images.filter((_, i) => i !== index);
+                        setFormData({ ...formData, images: newImages });
+                      }}
+                    >
+                      <Close fontSize="small" />
+                    </IconButton>
+                  </Box>
+                )
               ))}
             </Box>
           </Box>

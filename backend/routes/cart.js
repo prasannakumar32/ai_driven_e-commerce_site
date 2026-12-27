@@ -1,16 +1,27 @@
 const express = require('express');
 const router = express.Router();
 const Product = require('../models/Product');
+const {
+  getProductImageUrl
+} = require('../utils/productImages');
 
 // Cart storage
 const carts = new Map();
+
+const withImageUrls = (cart) => ({
+  ...cart,
+  items: cart.items.map((item) => ({
+    ...item,
+    image: getProductImageUrl(item.name, [item.image])
+  }))
+});
 
 // Get user's cart
 router.get('/', async (req, res) => {
   try {
     const userId = req.user?._id || req.session?.id || 'guest';
     const cart = carts.get(userId) || { items: [], total: 0 };
-    res.json(cart);
+    res.json(withImageUrls(cart));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -47,7 +58,7 @@ router.post('/add', async (req, res) => {
         product: productId,
         name: product.name,
         price: product.price,
-        image: product.images[0],
+        image: getProductImageUrl(product.name, product.images || []),
         quantity,
         stock: product.stock
       });
@@ -61,7 +72,7 @@ router.post('/add', async (req, res) => {
 
     carts.set(userId, cart);
 
-    res.json({ message: 'Item added to cart', cart });
+    res.json({ message: 'Item added to cart', cart: withImageUrls(cart) });
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
