@@ -179,8 +179,11 @@ const ProductDetail = () => {
                   if (currentIndex < imageArray.length - 1) {
                     setSelectedImage(currentIndex + 1);
                   } else {
-                    // Final fallback to placeholder
-                    e.target.src = 'https://via.placeholder.com/400x400/cccccc/666666?text=No+Image';
+                    const slug = (product.name || 'product')
+                      .toLowerCase()
+                      .replace(/[^a-z0-9]+/g, '-')
+                      .replace(/^-|-$/g, '') || 'product';
+                    e.target.src = `/api/images/product/${encodeURIComponent(slug)}.jpg?category=${encodeURIComponent(product.category || 'electronics')}`;
                   }
                 }}
               />

@@ -6,6 +6,27 @@ const mongoose = require('mongoose');
 const getRecommendations = require('../utils/aiRecommendations').getRecommendations;
 const getRelatedProducts = require('../utils/aiRecommendations').getRelatedProducts;
 
+const withImageFallback = (product) => {
+  const plainProduct = typeof product.toObject === 'function'
+    ? product.toObject()
+    : { ...product };
+  const slug = (plainProduct.name || 'product')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '') || 'product';
+  const fallbackImage = `/api/images/product/${encodeURIComponent(slug)}.jpg?category=${encodeURIComponent(plainProduct.category || 'electronics')}`;
+  const images = Array.isArray(plainProduct.images)
+    ? plainProduct.images.filter(Boolean)
+    : [];
+
+  if (!images.includes(fallbackImage)) {
+    images.push(fallbackImage);
+  }
+
+  plainProduct.images = images;
+  return plainProduct;
+};
+
 // AI-powered category detection for search
 const detectSearchCategories = (searchQuery) => {
   const categories = [];
@@ -101,7 +122,7 @@ router.get('/', async (req, res) => {
         const paginatedProducts = sortedProducts.slice(skip, skip + parseInt(limit));
         
         res.json({
-          products: paginatedProducts,
+          products: paginatedProducts.map(withImageFallback),
           currentPage: parseInt(page),
           totalPages: Math.ceil(sortedProducts.length / limit),
           totalProducts: sortedProducts.length
@@ -141,7 +162,7 @@ router.get('/', async (req, res) => {
     const total = await Product.countDocuments(query);
 
     res.json({
-      products,
+      products: products.map(withImageFallback),
       currentPage: parseInt(page),
       totalPages: Math.ceil(total / limit),
       totalProducts: total

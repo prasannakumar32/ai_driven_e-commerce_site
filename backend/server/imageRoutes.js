@@ -17,15 +17,24 @@ const generateProductImage = (productName, category) => {
   const bgColor = colors[category] || '#666666';
   const shortName = productName.length > 20 ? productName.substring(0, 17) + '...' : productName;
   
+  const escapeXml = (value) => String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+  const safeName = escapeXml(shortName);
+  const safeCategory = escapeXml(category.charAt(0).toUpperCase() + category.slice(1));
+
   return `
     <svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
       <rect width="300" height="300" fill="${bgColor}"/>
       <rect x="10" y="10" width="280" height="280" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
       <text x="150" y="120" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">
-        ${shortName}
+        ${safeName}
       </text>
       <text x="150" y="150" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white" opacity="0.8">
-        ${category.charAt(0).toUpperCase() + category.slice(1)}
+        ${safeCategory}
       </text>
       <circle cx="150" cy="200" r="30" fill="none" stroke="white" stroke-width="2" opacity="0.5"/>
       <path d="M150 180 L150 220 M130 200 L170 200" stroke="white" stroke-width="2" opacity="0.7"/>
@@ -44,7 +53,7 @@ router.get('/product/:imageName', (req, res) => {
     .replace(/\b\w/g, l => l.toUpperCase());
   
   // Determine category from filename or use default
-  let category = 'electronics';
+  let category = req.query.category || 'electronics';
   if (imageName.includes('nike') || imageName.includes('air') || imageName.includes('shoes')) {
     category = 'sports';
   } else if (imageName.includes('book') || imageName.includes('gatsby')) {

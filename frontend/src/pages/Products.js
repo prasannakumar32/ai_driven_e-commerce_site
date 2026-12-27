@@ -743,12 +743,22 @@ const Products = () => {
           onError={(e) => {
             const currentSrc = e.target.src;
             const imageArray = product.images || [];
-            const currentIndex = imageArray.findIndex(img => img === currentSrc);
+            const currentIndex = imageArray.findIndex(img => {
+              try {
+                return new URL(img, window.location.origin).href === currentSrc;
+              } catch {
+                return img === currentSrc;
+              }
+            });
 
             if (currentIndex < imageArray.length - 1) {
               e.target.src = imageArray[currentIndex + 1];
             } else {
-              e.target.src = 'https://via.placeholder.com/300x220/f5f5f5/999999?text=No+Image';
+              const slug = (product.name || 'product')
+                .toLowerCase()
+                .replace(/[^a-z0-9]+/g, '-')
+                .replace(/^-|-$/g, '') || 'product';
+              e.target.src = `/api/images/product/${encodeURIComponent(slug)}.jpg?category=${encodeURIComponent(product.category || 'electronics')}`;
             }
           }}
         />
